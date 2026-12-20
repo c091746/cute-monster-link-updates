@@ -1,0 +1,7 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/c091746/cute-monster-link-updates/main/cute-monster-link.apk",
+  "sha256": "a9a272ee5cd228a293b2ea770142f2d9c6575fa5251e0fc1c00df96139a34464",
+  "notes": "1. 新增 App 內檢查更新、下載與安裝功能（主畫面提示膠囊與設定內「檢查更新」按鈕）\n2. 連線消除改為隨機不重複輪播音效，內建 8 種萌獸萌叫聲，並新增蘇打泡泡、夢幻八音盒、復古像素音效包（可試聽）\n3. 成就系統擴充至 40 項（含銅/銀/金/鑽石分級、篩選、一鍵全領），造型商店新增場景主題、連線特效、方塊框飾與道具補給包"
+}
