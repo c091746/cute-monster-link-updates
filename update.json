@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4.0",
+  "versionCode": 6,
+  "versionName": "1.5.0",
   "apkUrl": "https://raw.githubusercontent.com/c091746/cute-monster-link-updates/main/cute-monster-link.apk",
-  "sha256": "37da7fd81fc3c77e793c140dad2a1defb4f48d114dfcbd8411750e0f172eb2df",
-  "notes": "1. 每日挑戰排行榜可以查看過去每一天的名次和分數\n2. 新增「每日之王」，看看誰拿過最多次每日冠軍（前三名）\n3. 修正冒險模式超過第 20 關或 60 顆星時，排行榜沒有完整記錄的問題"
+  "sha256": "981d00cea88c8653ccb40c5fa4286aa4584defbfe7bcbe730ab90534b2145a70",
+  "notes": "1. 整理遊戲計分與計時的程式並加強自動檢查，玩法和計分方式都沒有改變"
 }
