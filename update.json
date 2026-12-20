@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
+  "versionCode": 5,
+  "versionName": "1.4.0",
   "apkUrl": "https://raw.githubusercontent.com/c091746/cute-monster-link-updates/main/cute-monster-link.apk",
-  "sha256": "e00f0d3ccbb3af3898c2d233537154d5c03ea70d425841a019ac45c6513a2d02",
-  "notes": "1. 冒險模式擴充為 3 章共 30 關，新增收集、碎石、拆彈目標與三星任務\n2. 新方塊「石頭」與「炸彈」登場，盲盒改成記憶玩法，新玩法附教學\n3. 怪獸會呼吸、跳動，結算畫面加上星星演出與彩紙\n4. 修正雙人對戰切到背景仍倒數、切換深色模式遺失進度等問題，並加強排行榜安全"
+  "sha256": "37da7fd81fc3c77e793c140dad2a1defb4f48d114dfcbd8411750e0f172eb2df",
+  "notes": "1. 每日挑戰排行榜可以查看過去每一天的名次和分數\n2. 新增「每日之王」，看看誰拿過最多次每日冠軍（前三名）\n3. 修正冒險模式超過第 20 關或 60 顆星時，排行榜沒有完整記錄的問題"
 }
