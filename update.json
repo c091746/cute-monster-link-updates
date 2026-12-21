@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6.0",
+  "versionCode": 8,
+  "versionName": "1.7.0",
   "apkUrl": "https://raw.githubusercontent.com/c091746/cute-monster-link-updates/main/cute-monster-link.apk",
-  "sha256": "78ac796e3b5484cd1679a016af53016179bfbe8d83738fc6e3ebf3cb8383f58a",
-  "notes": "1. 第 10、20、30 關變成 Boss 關：每次配對都會打到 Boss，Boss 蓄力滿了會出招搗亂盤面\n2. 小怪獸有了開心、興奮、受傷、生氣的表情\n3. 雙人對戰可以互相干擾：打出 3 連擊以上，會往對手盤面丟冰塊和石頭\n4. 無盡模式每過一波可以從三張卡挑一張增益，下一波還會隨機換規則\n5. 選關改成三章冒險地圖\n6. 背景音樂變成 5 首：每章一首、Boss 戰一首、休閒模式一首比較慢的\n7. 首頁標題字更清楚了"
+  "sha256": "140160862b83f809b64addbb0cf2e4694a69fca82cdb1ff23010c35cdba4c56a",
+  "notes": "1. 新增連線對戰：按「雙人對戰 → 連線對戰」，同時在找對手的兩個人會自動配在一起，各用自己的手機 PK\n2. 連線對戰打出 3 連擊以上一樣會丟冰塊、石頭給對手，打完可以按「再來一局」\n3. 九個主題都有會動的背景，商店裡的主題預覽也會動"
 }
