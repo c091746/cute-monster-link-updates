@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.8.1",
+  "versionCode": 11,
+  "versionName": "1.8.2",
   "apkUrl": "https://raw.githubusercontent.com/c091746/cute-monster-link-updates/main/cute-monster-link.apk",
-  "sha256": "305de9215d16d0bec93ecabcf24c86643986c68c32e900442c6a1f7b6af1b8aa",
-  "notes": "1. 連線對戰盤面變大（24 對、10 種萌獸），一局改成 90 秒，比賽更有來有往\n2. 連線對戰只會配到同樣更新到新版的親友"
+  "sha256": "3d6194aecb3e6e53f0da9a0217108f001e3b4567d3c56a9285b0ac70d9b011a7",
+  "notes": "1. 每日挑戰的道具改成每種免費 2 次，不能用庫存或金幣，大家站在同一起跑線\n2. 每日挑戰時間到不能再花金幣續關"
 }
