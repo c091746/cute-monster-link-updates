@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7.0",
+  "versionCode": 9,
+  "versionName": "1.8.0",
   "apkUrl": "https://raw.githubusercontent.com/c091746/cute-monster-link-updates/main/cute-monster-link.apk",
-  "sha256": "140160862b83f809b64addbb0cf2e4694a69fca82cdb1ff23010c35cdba4c56a",
-  "notes": "1. 新增連線對戰：按「雙人對戰 → 連線對戰」，同時在找對手的兩個人會自動配在一起，各用自己的手機 PK\n2. 連線對戰打出 3 連擊以上一樣會丟冰塊、石頭給對手，打完可以按「再來一局」\n3. 九個主題都有會動的背景，商店裡的主題預覽也會動"
+  "sha256": "f7aeb3004bceba17fa2171844e8a234d744f37a5c2d83dd1f9625a4e90f109ff",
+  "notes": "1. 冒險關卡擴充到 100 關、10 個章節，還有菱形、蘑菇、花朵、沙漏、皇冠新盤面\n2. 第 7–10 章有新方塊：會蔓延的棉花糖、會變身的搗蛋鬼、鎖頭和鑰匙\n3. 閃亮萌獸偶爾會出現！配對掉可以拿金幣，還能收進圖鑑\n4. 圖鑑新增好感度等級：多跟萌獸配對，解鎖表情、小秘密和金幣\n5. 炸彈爆炸更明顯，首頁標題更清楚"
 }
