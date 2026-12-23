@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "1.8.2",
+  "versionCode": 12,
+  "versionName": "1.9.0",
   "apkUrl": "https://raw.githubusercontent.com/c091746/cute-monster-link-updates/main/cute-monster-link.apk",
-  "sha256": "3d6194aecb3e6e53f0da9a0217108f001e3b4567d3c56a9285b0ac70d9b011a7",
-  "notes": "1. 每日挑戰的道具改成每種免費 2 次，不能用庫存或金幣，大家站在同一起跑線\n2. 每日挑戰時間到不能再花金幣續關"
+  "sha256": "42a56261a3177d3648159588f34ee958a4073b21b8e9b7c878dc9f8752bf1af4",
+  "notes": "1. 萌獸可以進化了！好感度 Lv10 後在圖鑑花金幣買專屬道具，進化成 2 階，之後還能進化到 3 階\n2. 進化後可以在圖鑑自由切換型態，牌面會跟著變\n3. 新增兩個進化成就\n4. 新增第 11 章「時空夢境」（101–110 關）：傳送門、套娃、時鐘怪、救援寶寶四種新機關，還有新 Boss"
 }
